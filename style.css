@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+   
+}
+img{
+    height: 10vh;
+    margin-left: 50px;
+}
+#head{
+    align-items: center;
+    background-color: black;
+    display: flex;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   
+}
+#nav-bar ul{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 300px;
+    gap: 25px;
+    
+}
+#nav-bar ul li{
+    list-style: none;
+    text-decoration: none;
+
+    
+    
+    
+}
+#nav-bar ul li a{
+    text-decoration: none;
+    display: flex;
+  
+    color: white;
+}
+#button{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    gap: 10px;
+    margin-left: 100px;
+}
+#One{
+border: 1px solid white;
+padding:5px 10px;
+
+color: white;
+background-color: black;
+border-radius: 20px;
+}
+#two{
+    border: 1px solid red;
+    color: white;
+    background-color: red;
+    padding: 10px;
+    border-radius: 20px;
+    padding: 7px 10px;
+   
+}
+#icon{
+    border: 1px solid white;
+    border-radius: 50px;
+    background-color: white;
+    padding: 5px;
+    color: red;
+}
+
+
+
+
